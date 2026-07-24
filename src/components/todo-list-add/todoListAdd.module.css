@@ -1,0 +1,53 @@
+.todoListAdd {
+  display: grid;
+  align-self: center;
+}
+
+.todoListAddInputContainer.todoListAddInputContainer {
+  padding: 0;
+}
+
+.todoListAddInput {
+  position: relative;
+  display: inline-block;
+  width: 100%;
+  padding-left: 5px;
+  border-radius: 5px;
+  box-shadow: none;
+  transition: all 1s ease-in-out;
+  /* box-shadow: rgba(0, 0, 0, 0.09) 0px 2px 14px; */
+}
+
+.todoListAddInput::after {
+  content: "";
+  border-radius: 5px;
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  box-shadow: rgba(0, 0, 0, 0.09) 0px 2px 14px;
+  opacity: 0;
+  -webkit-transition: all 1s cubic-bezier(0.165, 0.84, 0.44, 1);
+  transition: all 1s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.todoListAddInput:hover {
+  transform: scale(1, 1);
+}
+
+.todoListAddInput:hover::after {
+  opacity: 1;
+}
+
+.addTaskBtn.addTaskBtn {
+  border-radius: 7px;
+  text-transform: none;
+  transition: all 0.4s;
+}
+
+.addTaskBtn:hover {
+  opacity: 0.7;
+  background-color: #b2c6c9;
+}

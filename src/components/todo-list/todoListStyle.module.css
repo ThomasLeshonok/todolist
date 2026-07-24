@@ -1,0 +1,46 @@
+.todoListContainer {
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  border-radius: 10px;
+  padding-top: 30px;
+  padding-bottom: 30px;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+  background-color: #efe9f4;
+}
+
+.todoListTitle.todoListTitle {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.todoListAddContainer {
+  display: grid;
+  justify-content: center;
+  grid-template-columns: 70% 15%;
+  grid-column-gap: 30px;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+}
+
+.taskListContainer.taskListContainer {
+  display: grid;
+  grid-gap: 10px;
+  width: 100%;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+@media (max-width: 464px) {
+  .todoListContainer.todoListContainer {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .todoListAddContainer.todoListAddContainer {
+    grid-template-columns: 60% 25%;
+    grid-column-gap: 10px;
+    padding-left: 5px;
+    padding-right: 5px;
+  }
+}

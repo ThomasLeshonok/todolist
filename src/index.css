@@ -1,0 +1,15 @@
+body {
+  margin: 0;
+  display: grid;
+  align-items: center;
+  justify-items: center;
+  min-width: 120px;
+  min-height: 100vh;
+}
+
+#root {
+  max-width: 400px;
+  width: 96%;
+  margin-left: 10px;
+  margin-right: 10px;
+}
